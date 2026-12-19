@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:33:41+07:00",
+  "updated_at": "2026-12-20T03:58:17+07:00",
   "source": "D:\\GeminiMuseProtocol\\packs",
   "packs": [
     {
@@ -42,26 +42,26 @@
       "previews": [
         {
           "file": "P1_Hero.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P1_Hero.jpg?v=6bcf6217e45a2405"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P1_Hero.jpg?v=eee34f6366f172a4"
         },
         {
           "file": "P2_Top.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P2_Top.jpg?v=b87d6c21e61ae2f7"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P2_Top.jpg?v=7ffc58c8394083fa"
         },
         {
           "file": "P3_Semua_Sisi.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P3_Semua_Sisi.jpg?v=eba793ff00ad59a3"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P3_Semua_Sisi.jpg?v=f1fd7ecab257e8a9"
         },
         {
           "file": "P4_Tampak_Depan.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P4_Tampak_Depan.jpg?v=496225c3e6d5ffdb"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P4_Tampak_Depan.jpg?v=59a76c2871673d51"
         }
       ],
       "model": {
         "file": "Stasiun_Gunung_Kecil_Showcase.glb",
-        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Stasiun_Gunung_Kecil.glb?v=60b37eb55ffd2c3d",
-        "size_bytes": 1682692,
-        "sha256": "60b37eb55ffd2c3dbebfd05b02b920b25dcdfd5378dafd3cc8d9d1166853bc9c"
+        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Stasiun_Gunung_Kecil.glb?v=694c1d42230f1141",
+        "size_bytes": 1726072,
+        "sha256": "694c1d42230f1141005ef7696268f941baa09d5fdb76a4a5c1e625f0b9582edb"
       },
       "qc": null
     }
