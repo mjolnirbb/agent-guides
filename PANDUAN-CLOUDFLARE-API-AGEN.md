@@ -45,7 +45,7 @@ Wrangler butuh dua hal dari environment prosesnya:
   bukan diketik manual dan bukan dari file.
 - `CLOUDFLARE_ACCOUNT_ID` — ID akun Cloudflare tujuan.
 
-Project yang dikenal di akun 0893 (dani.ridwan0893@gmail.com):
+Project yang dikenal di akun 0893:
 
 - `bengkel-mobil-a3` → a3auto.id
 - `direktori-micro-tools-gratis` → mjolnirbb.com
@@ -65,7 +65,7 @@ Dani membuat satu token per agen di dashboard Cloudflare
 - **Account | Account Settings | Read**
 - **User | User Details | Read**
 - Account resources: **hanya akun 0893**
-  (dani.ridwan0893@gmail.com), bukan semua akun.
+ , bukan semua akun.
 - Nama token jelas per agen, misalnya `piw-pages-deploy-2026`,
   supaya gampang dikenali dan dicabut.
 - Expiration dan IP filtering: keputusan Dani; tanpa expiration
