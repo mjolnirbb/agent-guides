@@ -71,6 +71,19 @@ Dani membuat satu token per agen di dashboard Cloudflare
 - Expiration dan IP filtering: keputusan Dani; tanpa expiration
   berarti token hidup sampai dicabut manual.
 
+> **PERINGATAN — Account policy WAJIB dipilih (kejadian nyata 2026-12-19):**
+> Saat membuat token, di bagian **Account Resources / Account policy**
+> WAJIB **Include → akun 0893**. Jangan hanya memilih Zone Resources.
+> Token yang cuma punya zone akan terlihat "setengah jalan": zone
+> a3auto.id dan mjolnirbb.com terbaca, tetapi daftar Workers kosong
+> dan Pages/KV ditolak **403** — karena Pages, Workers, dan KV itu
+> sumber daya level akun, bukan level zone.
+>
+> Kalau sudah terlanjur: dashboard Cloudflare → API Tokens → token
+> tersebut → **Edit** → **Account policy** → **Include** → pilih akun
+> 0893 → **Save**. Nilai token tidak berubah, tidak perlu membuat
+> token baru dan tidak perlu menempel ulang ke secure entry.
+
 Permission segitu hanya bisa edit Pages dan membaca info akun/user.
 Tidak bisa ubah DNS di luar Pages, billing, atau layanan lain.
 
