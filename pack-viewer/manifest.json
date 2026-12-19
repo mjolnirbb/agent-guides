@@ -1,0 +1,42 @@
+{
+  "updated_at": "2026-12-20T01:30:04+07:00",
+  "source": "D:\\GeminiMuseProtocol\\packs",
+  "packs": [
+    {
+      "name": "Kota Apung di Tengah Danau",
+      "folder": "Kota_Apung_di_Tengah_Danau",
+      "previews": [
+        {
+          "file": "P1_Hero.jpg",
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Kota_Apung_di_Tengah_Danau/P1_Hero.jpg?v=85da46e237c87390"
+        },
+        {
+          "file": "P2_Detail.jpg",
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Kota_Apung_di_Tengah_Danau/P2_Detail.jpg?v=748967158a4b8375"
+        },
+        {
+          "file": "P3_Lineup.jpg",
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Kota_Apung_di_Tengah_Danau/P3_Lineup.jpg?v=e1cb127f5a47e0dc"
+        },
+        {
+          "file": "P4_Atmosphere.jpg",
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Kota_Apung_di_Tengah_Danau/P4_Atmosphere.jpg?v=25528c8e559566b3"
+        }
+      ]
+    },
+    {
+      "name": "Space Outpost",
+      "folder": "Space_Outpost",
+      "previews": [
+        {
+          "file": "P1_Hero.jpg",
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Space_Outpost/P1_Hero.jpg?v=0ca736ea92f05a1f"
+        },
+        {
+          "file": "P2_Detail.jpg",
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Space_Outpost/P2_Detail.jpg?v=6616e90982518ea4"
+        }
+      ]
+    }
+  ]
+}
