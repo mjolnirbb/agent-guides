@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:30:04+07:00",
+  "updated_at": "2026-12-20T01:49:08+07:00",
   "source": "D:\\GeminiMuseProtocol\\packs",
   "packs": [
     {
@@ -22,21 +22,19 @@
           "file": "P4_Atmosphere.jpg",
           "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Kota_Apung_di_Tengah_Danau/P4_Atmosphere.jpg?v=25528c8e559566b3"
         }
-      ]
-    },
-    {
-      "name": "Space Outpost",
-      "folder": "Space_Outpost",
-      "previews": [
-        {
-          "file": "P1_Hero.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Space_Outpost/P1_Hero.jpg?v=0ca736ea92f05a1f"
-        },
-        {
-          "file": "P2_Detail.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Space_Outpost/P2_Detail.jpg?v=6616e90982518ea4"
-        }
-      ]
+      ],
+      "model": {
+        "file": "Kota_Apung_di_Tengah_Danau_Showcase.glb",
+        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Kota_Apung_di_Tengah_Danau.glb?v=a3cb0a954d59e02e",
+        "size_bytes": 4961200,
+        "sha256": "a3cb0a954d59e02e3e142e2708fc545f4f680e54f4e69ae79f48e693cf3f45fb"
+      },
+      "qc": {
+        "decision": "APPROVE",
+        "note": "",
+        "at": "2026-12-20T00:08:00+07:00",
+        "source": "chat Dani: Tangganya oke, approve publish"
+      }
     }
   ]
 }
