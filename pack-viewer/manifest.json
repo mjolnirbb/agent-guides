@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:01:47+07:00",
+  "updated_at": "2026-12-20T11:02:44+07:00",
   "source": "D:\\GeminiMuseProtocol\\packs",
   "packs": [
     {
@@ -42,15 +42,15 @@
       "previews": [
         {
           "file": "P1_Hero.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P1_Hero.jpg?v=43ce184f2eedfee8"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P1_Hero.jpg?v=deb0af724cb872a0"
         },
         {
           "file": "P2_Top.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P2_Top.jpg?v=4a49feb0e904709d"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P2_Top.jpg?v=5c060b07b4284183"
         },
         {
           "file": "P3_Semua_Sisi.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P3_Semua_Sisi.jpg?v=a1afcd73995c35d1"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P3_Semua_Sisi.jpg?v=f08a2498d5e2a52a"
         },
         {
           "file": "P4_Tampak_Depan.jpg",
@@ -59,9 +59,9 @@
       ],
       "model": {
         "file": "Stasiun_Gunung_Kecil_Showcase.glb",
-        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Stasiun_Gunung_Kecil.glb?v=47bf7af1a5a3ecaa",
-        "size_bytes": 2245708,
-        "sha256": "47bf7af1a5a3ecaa014da4d848938d82f11dbe00e003277c2f9378fcfcc31f92"
+        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Stasiun_Gunung_Kecil.glb?v=8f1d33faa3e75253",
+        "size_bytes": 2246584,
+        "sha256": "8f1d33faa3e752532f23432c9e9abc33c5d9a318993a8c11f2cc87efe1b229b0"
       },
       "qc": null
     }
