@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:01:18+07:00",
+  "updated_at": "2026-12-20T20:36:42+07:00",
   "source": "D:\\GeminiMuseProtocol\\packs",
   "packs": [
     {
@@ -42,7 +42,7 @@
       "previews": [
         {
           "file": "P1_Hero.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P1_Hero.jpg?v=6f3c5724a5db5ea3"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Stasiun_Gunung_Kecil/P1_Hero.jpg?v=ca7a3ebaab4d810a"
         },
         {
           "file": "P2_Top.jpg",
@@ -59,9 +59,9 @@
       ],
       "model": {
         "file": "Stasiun_Gunung_Kecil_Showcase.glb",
-        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Stasiun_Gunung_Kecil.glb?v=533d77ee29090e7d",
-        "size_bytes": 2259784,
-        "sha256": "533d77ee29090e7dbba8de1662c313af99637b89fc2a76076aaceed54e2612ec"
+        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Stasiun_Gunung_Kecil.glb?v=8af5028aaa7e506a",
+        "size_bytes": 3389016,
+        "sha256": "8af5028aaa7e506af0857218b492838241776d2ab1ea67bb332b874abd59dd4c"
       },
       "qc": null
     }
