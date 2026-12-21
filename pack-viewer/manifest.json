@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:10:52+07:00",
+  "updated_at": "2026-12-21T23:40:44+07:00",
   "source": "D:\\GeminiMuseProtocol\\packs",
   "packs": [
     {
@@ -42,19 +42,19 @@
       "previews": [
         {
           "file": "P1_Hero.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Pelabuhan_Tengkorak/P1_Hero.jpg?v=dfe526e313d5209c"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Pelabuhan_Tengkorak/P1_Hero.jpg?v=a5066fbe0ead59fd"
         },
         {
           "file": "P2_Top.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Pelabuhan_Tengkorak/P2_Top.jpg?v=5101d1dbd151a714"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Pelabuhan_Tengkorak/P2_Top.jpg?v=ceb7dee7bac9fb89"
         },
         {
           "file": "P3_Tampak_Depan.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Pelabuhan_Tengkorak/P3_Tampak_Depan.jpg?v=856e73633b33ece4"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Pelabuhan_Tengkorak/P3_Tampak_Depan.jpg?v=b3f930e8ec847182"
         },
         {
           "file": "P4_Tampak_Belakang.jpg",
-          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Pelabuhan_Tengkorak/P4_Tampak_Belakang.jpg?v=ecc64221344092d2"
+          "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/previews/Pelabuhan_Tengkorak/P4_Tampak_Belakang.jpg?v=0a2d78f098685bfc"
         }
       ],
       "model": {
