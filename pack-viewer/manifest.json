@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:40:44+07:00",
+  "updated_at": "2026-12-22T09:29:54+07:00",
   "source": "D:\\GeminiMuseProtocol\\packs",
   "packs": [
     {
@@ -59,9 +59,9 @@
       ],
       "model": {
         "file": "Pelabuhan_Tengkorak_Showcase.glb",
-        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Pelabuhan_Tengkorak.glb?v=d657902848318ce8",
-        "size_bytes": 5105124,
-        "sha256": "d657902848318ce8a3da4909de9d91737a12c44b640a826d4fcc6fe002397be2"
+        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Pelabuhan_Tengkorak.glb?v=41bb00cd30ef0d43",
+        "size_bytes": 5065428,
+        "sha256": "41bb00cd30ef0d43fadaa94ec2219680eec7f1e5bd417e9d7146fea73da29453"
       },
       "qc": null
     },
