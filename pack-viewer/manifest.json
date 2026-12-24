@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-23T09:33:05+07:00",
+  "updated_at": "2026-12-24T22:32:20+07:00",
   "source": "D:\\GeminiMuseProtocol\\packs",
   "packs": [
+    {
+      "name": "Cozy Rainy Night Market",
+      "folder": "Cozy_Rainy_Night_Market",
+      "previews": [],
+      "model": {
+        "file": "cozy_rainy_night_market.glb",
+        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Cozy_Rainy_Night_Market.glb?v=13bfa28a3b9b1c3c",
+        "size_bytes": 3735916,
+        "sha256": "13bfa28a3b9b1c3c0ea1073983bd257b484ce8800952f7bba11ba1e4a226c829"
+      },
+      "qc": null
+    },
     {
       "name": "Kota Apung di Tengah Danau",
       "folder": "Kota_Apung_di_Tengah_Danau",
