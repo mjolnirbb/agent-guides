@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:35:11+07:00",
+  "updated_at": "2026-12-25T04:34:07+07:00",
   "source": "D:\\GeminiMuseProtocol\\packs",
   "packs": [
     {
@@ -8,9 +8,9 @@
       "previews": [],
       "model": {
         "file": "cozy_rainy_night_market.glb",
-        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Cozy_Rainy_Night_Market.glb?v=02217344e86497cd",
-        "size_bytes": 5104924,
-        "sha256": "02217344e86497cd3f35ef7a22b139f7d4f81db96c1a486266201d28ac0d4fd5"
+        "url": "https://raw.githubusercontent.com/mjolnirbb/agent-guides/main/pack-viewer/models/Cozy_Rainy_Night_Market.glb?v=03ac94d5b9637c34",
+        "size_bytes": 5130108,
+        "sha256": "03ac94d5b9637c3440ed405fdda4adb48c41aa8071336c7d28c3b3f584b6ecac"
       },
       "qc": null
     },
